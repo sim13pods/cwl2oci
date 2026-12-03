@@ -21,6 +21,11 @@ It writes an `annotations.json` file shaped like this:
 The plugin generates metadata only. It does not build or publish an OCI image,
 and it does not provide a standalone CLI.
 
+!!! important "Python version support"
+
+    Starting with version 0.2.0, Python 3.10 support has been removed because it has
+    reached end of life (EOL). Python 3.15 is now supported.
+
 ## Choose your path
 
 - [Generate your first annotation file](tutorials/first-steps.md) in a guided
@@ -32,6 +37,6 @@ and it does not provide a standalone CLI.
 
 ## Requirements
 
-- Python 3.10 or newer
+- Python 3.11 or newer
 - A Transpiler-Mate-compatible host when the plugin is not invoked directly
 - A context containing normalized software metadata and a selected CWL process

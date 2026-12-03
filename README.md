@@ -44,6 +44,10 @@ contract and registers `cwl2oci.plugin:cwl2oci` in the
 `transpiler_mate.plugins` entry-point group. It does not install a standalone
 command-line program or build an OCI image.
 
+> [!IMPORTANT]
+> Starting with version 0.2.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Installation
 
 ```console
@@ -52,7 +56,7 @@ cd cwl2oci
 python -m pip install .
 ```
 
-Python 3.10 or newer is required. A compatible Transpiler-Mate host supplies the
+Python 3.11 or newer is required. A compatible Transpiler-Mate host supplies the
 CWL context and defines how plugins are invoked.
 
 ## Documentation
